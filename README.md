@@ -85,6 +85,7 @@ Servicio: Travesia Bahia de Puerto Varas | Duracion : 1.5 horas | Tipo: Paseo La
 * * *
  
 **Repositorio GitHub:** https://github.com/LancerClass7/LlanquihueTourApp-S7
+
 **Fecha de entrega:** 05-12-2026
  
 * * *
